@@ -104,4 +104,4 @@
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/data-analysis-projects.git
+git clone https://github.com/Gado123567/PRODIGY_DS_MD.git
